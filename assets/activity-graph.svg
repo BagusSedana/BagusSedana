@@ -1,0 +1,42 @@
+<svg width="860" height="240" viewBox="0 0 860 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Contribution Activity Graph">
+  <defs>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.01" />
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font: 700 17px 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif; fill: #10B981; }
+    .meta { font: 600 12px 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif; fill: #8B949E; }
+    .axis { font: 500 11px 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif; fill: #8B949E; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="859" height="239" rx="8" fill="#0D1117" stroke="#21262D" />
+  <text x="24" y="34" class="title">BagusSedana's Contribution Activity (Last 30 Days)</text>
+  <text x="832" y="34" text-anchor="end" class="meta">64 contributions · peak 27/day</text>
+
+  
+  <line x1="52" y1="198.0" x2="832" y2="198.0" stroke="#21262D" stroke-dasharray="0" />
+  <text x="42" y="202.0" text-anchor="end" class="axis">0</text>
+  <line x1="52" y1="152.7" x2="832" y2="152.7" stroke="#21262D" stroke-dasharray="4 4" />
+  <text x="42" y="156.7" text-anchor="end" class="axis">10</text>
+  <line x1="52" y1="107.3" x2="832" y2="107.3" stroke="#21262D" stroke-dasharray="4 4" />
+  <text x="42" y="111.3" text-anchor="end" class="axis">20</text>
+  <line x1="52" y1="62.0" x2="832" y2="62.0" stroke="#21262D" stroke-dasharray="4 4" />
+  <text x="42" y="66.0" text-anchor="end" class="axis">30</text>
+  <path d="M 52.0 198.0 C 61.0 198.0, 69.9 198.0, 78.9 198.0 C 87.9 198.0, 96.8 198.0, 105.8 198.0 C 114.8 198.0, 123.7 198.0, 132.7 198.0 C 141.7 198.0, 150.6 198.0, 159.6 198.0 C 168.6 198.0, 177.5 198.0, 186.5 198.0 C 195.4 198.0, 204.4 198.0, 213.4 198.0 C 222.3 198.0, 231.3 118.7, 240.3 98.3 C 249.2 77.9, 258.2 75.6, 267.2 75.6 C 276.1 75.6, 285.1 198.0, 294.1 198.0 C 303.0 198.0, 312.0 193.5, 321.0 193.5 C 329.9 193.5, 338.9 198.0, 347.9 198.0 C 356.8 198.0, 365.8 198.0, 374.8 198.0 C 383.7 198.0, 392.7 198.0, 401.7 198.0 C 410.6 198.0, 419.6 198.0, 428.6 198.0 C 437.5 198.0, 446.5 198.0, 455.4 198.0 C 464.4 198.0, 473.4 198.0, 482.3 198.0 C 491.3 198.0, 500.3 198.0, 509.2 198.0 C 518.2 198.0, 527.2 198.0, 536.1 198.0 C 545.1 198.0, 554.1 198.0, 563.0 198.0 C 572.0 198.0, 581.0 198.0, 589.9 198.0 C 598.9 198.0, 607.9 198.0, 616.8 198.0 C 625.8 198.0, 634.8 198.0, 643.7 198.0 C 652.7 198.0, 661.7 170.8, 670.6 170.8 C 679.6 170.8, 688.6 198.0, 697.5 198.0 C 706.5 198.0, 715.4 198.0, 724.4 198.0 C 733.4 198.0, 742.3 198.0, 751.3 198.0 C 760.3 198.0, 769.2 198.0, 778.2 198.0 C 787.2 198.0, 796.1 170.8, 805.1 170.8 C 814.1 170.8, 823.0 182.9, 832.0 188.9 L 832.0 198.0 L 52.0 198.0 Z" fill="url(#areaGrad)" />
+  <path d="M 52.0 198.0 C 61.0 198.0, 69.9 198.0, 78.9 198.0 C 87.9 198.0, 96.8 198.0, 105.8 198.0 C 114.8 198.0, 123.7 198.0, 132.7 198.0 C 141.7 198.0, 150.6 198.0, 159.6 198.0 C 168.6 198.0, 177.5 198.0, 186.5 198.0 C 195.4 198.0, 204.4 198.0, 213.4 198.0 C 222.3 198.0, 231.3 118.7, 240.3 98.3 C 249.2 77.9, 258.2 75.6, 267.2 75.6 C 276.1 75.6, 285.1 198.0, 294.1 198.0 C 303.0 198.0, 312.0 193.5, 321.0 193.5 C 329.9 193.5, 338.9 198.0, 347.9 198.0 C 356.8 198.0, 365.8 198.0, 374.8 198.0 C 383.7 198.0, 392.7 198.0, 401.7 198.0 C 410.6 198.0, 419.6 198.0, 428.6 198.0 C 437.5 198.0, 446.5 198.0, 455.4 198.0 C 464.4 198.0, 473.4 198.0, 482.3 198.0 C 491.3 198.0, 500.3 198.0, 509.2 198.0 C 518.2 198.0, 527.2 198.0, 536.1 198.0 C 545.1 198.0, 554.1 198.0, 563.0 198.0 C 572.0 198.0, 581.0 198.0, 589.9 198.0 C 598.9 198.0, 607.9 198.0, 616.8 198.0 C 625.8 198.0, 634.8 198.0, 643.7 198.0 C 652.7 198.0, 661.7 170.8, 670.6 170.8 C 679.6 170.8, 688.6 198.0, 697.5 198.0 C 706.5 198.0, 715.4 198.0, 724.4 198.0 C 733.4 198.0, 742.3 198.0, 751.3 198.0 C 760.3 198.0, 769.2 198.0, 778.2 198.0 C 787.2 198.0, 796.1 170.8, 805.1 170.8 C 814.1 170.8, 823.0 182.9, 832.0 188.9" fill="none" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="240.3" cy="98.3" r="3.6" fill="#0D1117" stroke="#10B981" stroke-width="2"><title>2026-11-16: 22</title></circle>
+  <circle cx="267.2" cy="75.6" r="3.6" fill="#0D1117" stroke="#10B981" stroke-width="2"><title>2026-11-17: 27</title></circle>
+  <circle cx="321.0" cy="193.5" r="3.6" fill="#0D1117" stroke="#10B981" stroke-width="2"><title>2026-11-19: 1</title></circle>
+  <circle cx="670.6" cy="170.8" r="3.6" fill="#0D1117" stroke="#10B981" stroke-width="2"><title>2026-12-02: 6</title></circle>
+  <circle cx="805.1" cy="170.8" r="3.6" fill="#0D1117" stroke="#10B981" stroke-width="2"><title>2026-12-07: 6</title></circle>
+  <circle cx="832.0" cy="188.9" r="3.6" fill="#0D1117" stroke="#10B981" stroke-width="2"><title>2026-12-08: 2</title></circle>
+  <text x="52.0" y="224" text-anchor="middle" class="axis">Nov 9</text>
+  <text x="186.5" y="224" text-anchor="middle" class="axis">Nov 14</text>
+  <text x="321.0" y="224" text-anchor="middle" class="axis">Nov 19</text>
+  <text x="455.4" y="224" text-anchor="middle" class="axis">Nov 24</text>
+  <text x="589.9" y="224" text-anchor="middle" class="axis">Nov 29</text>
+  <text x="724.4" y="224" text-anchor="middle" class="axis">Dec 4</text>
+  <text x="832.0" y="224" text-anchor="middle" class="axis">Dec 8</text>
+</svg>
