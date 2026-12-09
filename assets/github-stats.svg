@@ -16,7 +16,7 @@
       <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/>
     </svg>
     <text x="24" y="0" class="label">Total Commits (1Y)</text>
-    <text x="292" y="0" text-anchor="end" class="value">248</text>
+    <text x="292" y="0" text-anchor="end" class="value">258</text>
   </g>
   <g transform="translate(24, 91)">
     <svg x="0" y="-12" width="15" height="15" viewBox="0 0 16 16" fill="#10B981">
@@ -36,8 +36,8 @@
     <svg x="0" y="-12" width="15" height="15" viewBox="0 0 16 16" fill="#10B981">
       <path d="M1.5 1.75V13.5h13.75a.75.75 0 0 1 0 1.5H.75a.75.75 0 0 1-.75-.75V1.75a.75.75 0 0 1 1.5 0Zm14.28 2.53-5.25 5.25a.75.75 0 0 1-1.06 0L7 7.06 4.28 9.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.25-3.25a.75.75 0 0 1 1.06 0L10 7.94l4.72-4.72a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"/>
     </svg>
-    <text x="24" y="0" class="label">Contribs (Last 30D)</text>
-    <text x="292" y="0" text-anchor="end" class="value">66</text>
+    <text x="24" y="0" class="label">PRs &amp; Issues (1Y)</text>
+    <text x="292" y="0" text-anchor="end" class="value">5</text>
   </g>
   <g transform="translate(24, 166)">
     <svg x="0" y="-12" width="15" height="15" viewBox="0 0 16 16" fill="#10B981">
@@ -50,8 +50,8 @@
   <g transform="translate(408, 104)">
     <circle cx="0" cy="0" r="42" stroke="#21262D" stroke-width="7" fill="none" />
     <circle cx="0" cy="0" r="42" stroke="#10B981" stroke-width="7" stroke-linecap="round" fill="none"
-      stroke-dasharray="263.89" stroke-dashoffset="123.50" transform="rotate(-90)" />
-    <text x="0" y="2" text-anchor="middle" class="ring-num">266</text>
+      stroke-dasharray="263.89" stroke-dashoffset="115.59" transform="rotate(-90)" />
+    <text x="0" y="2" text-anchor="middle" class="ring-num">281</text>
     <text x="0" y="18" text-anchor="middle" class="ring-sub">CONTRIBS</text>
     <text x="0" y="61" text-anchor="middle" class="ring-cap">Last 12 months</text>
   </g>
