@@ -153,7 +153,7 @@ Clean tens of thousands of old Gmail emails in minutes — 100% local, preview-f
 - 🌐 [Landing Page](https://bagussedana.github.io/gmail-cleaner/) · [Interactive Demo](https://bagussedana.github.io/gmail-cleaner/demo.html)
 
 [![Stars](https://img.shields.io/github/stars/BagusSedana/gmail-cleaner?style=social)](https://github.com/BagusSedana/gmail-cleaner)
-[![Release](https://img.shields.io/github/v/release/BagusSedana/gmail-cleaner?label=v1.0.0&color=f25f2c)](https://github.com/BagusSedana/gmail-cleaner/releases/latest)
+[![Release](https://img.shields.io/github/v/release/BagusSedana/gmail-cleaner?label=release&color=f25f2c)](https://github.com/BagusSedana/gmail-cleaner/releases/latest)
 
 </td>
 </tr>
