@@ -216,14 +216,14 @@ Modern hospitality & wellness website crafted with clean editorial UI/UX
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=BagusSedana&show_icons=true&bg_color=0d1117&border_color=21262d&border_radius=8&title_color=10b981&icon_color=10b981&text_color=c9d1d9&ring_color=10b981" alt="BagusSedana's GitHub Stats" height="175" />
-<img src="https://streak-stats.demolab.com/?user=BagusSedana&theme=dark&hide_border=false&border_radius=8&background=0D1117&border=21262D&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E" alt="GitHub Streak" height="175" />
+<img src="https://github-readme-stats.vercel.app/api?username=BagusSedana&show_icons=true&bg_color=0d1117&border_color=21262d&border_radius=8&title_color=10b981&icon_color=10b981&text_color=c9d1d9&ring_color=10b981" alt="BagusSedana's GitHub Stats" width="48%" />
+<img src="https://streak-stats.demolab.com/?user=BagusSedana&theme=dark&hide_border=false&border_radius=8&background=0D1117&border=21262D&ring=10B981&fire=10B981&currStreakLabel=10B981&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E" alt="GitHub Streak" width="48%" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BagusSedana&layout=compact&langs_count=6&bg_color=0d1117&border_color=21262d&border_radius=8&title_color=10b981&text_color=c9d1d9" alt="Most Used Languages" height="175" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BagusSedana&layout=compact&langs_count=6&bg_color=0d1117&border_color=21262d&border_radius=8&title_color=10b981&text_color=c9d1d9" alt="Most Used Languages" width="52%" />
 
 </div>
 
